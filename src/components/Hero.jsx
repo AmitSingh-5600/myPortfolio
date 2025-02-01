@@ -3,15 +3,15 @@ import { FaGithubSquare, FaLinkedin } from "react-icons/fa";
 
 function Hero() {
   return (
-    <div className="bg-emerald-100 md:slate-100 lg:bg-blue-100 xl:bg-red-100">
+    <div id="home" className="bg-emerald-100 ">
       <section className="relative">
-        <article className="h-[100vh] flex absolute">
-          <div className=" my-auto pl-8">
-            <h1 className="text-6xl font-bold">I&apos;m Amit Singh</h1>
-            <h2 className="text-2xl font-bold text-gray-600 mb-2">
+        <article className="h-[100vh] flex absolute z-10">
+          <div className=" my-auto pl-8 text-add-shadow">
+            <h1 className="text-4xl font-bold">I&apos;m Amit Singh</h1>
+            <h2 className="text-2xl font-bold text-gray-600 ">
               Full-Stack Developer
             </h2>
-            <p className="text-md font-medium text-gray-600">
+            <p className="text-md font-medium text-gray-600 my-2">
               &quot;Simplicity is my lens to uncover the essence of
               complexity.&quot;
             </p>
@@ -29,8 +29,12 @@ function Hero() {
           </div>
         </article>
 
-        <article className="flex justify-end">
-          <img src={Coding} alt="Hero Image" className="h-screen " />
+        <article className="flex justify-center lg:ml-[25%]">
+          <img
+            src={Coding}
+            alt="Hero Image"
+            className="h-screen opacity-25 sm:opacity-50 lg:opacity-100 "
+          />
         </article>
       </section>
     </div>

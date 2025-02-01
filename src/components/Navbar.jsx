@@ -1,11 +1,11 @@
 import { links } from "../data";
 function Navbar() {
   return (
-    <nav className="fixed bg-white/0 z-10">
+    <nav className="fixed bg-white/50 z-20 w-full">
       <div className="px-8 py-2 md:flex items-baseline gap-8">
-        <h2 className="text-5xl font-bold">
+        <h1 className="text-5xl font-bold text-add-shadow">
           Web<span className="text-emerald-600">Dev</span>
-        </h2>
+        </h1>
         <div className="flex gap-4">
           {links.map((link) => {
             const { id, href, text } = link;

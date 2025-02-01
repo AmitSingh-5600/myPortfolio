@@ -3,9 +3,9 @@ import { skills } from "../data";
 
 function SkilsCard() {
   return (
-    <div id="skills">
+    <div id="skills" className="mx-8">
       <SectionTitle />
-      <div className="grid m-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-w-7xl mx-auto">
+      <div className="grid m-8  md:grid-cols-2 lg:grid-cols-2 mx-auto xl:grid-cols-4">
         {skills.map((skill) => {
           return (
             <div key={skill.id} className="p-4">
