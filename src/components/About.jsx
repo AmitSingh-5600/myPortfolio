@@ -2,9 +2,9 @@ import Questions from "../assets/Questions.svg";
 
 function About() {
   return (
-    <div className="bg-white py-4">
-      <div className="m-8 lg:flex">
-        <div className=" flex-1">
+    <div id="about" className="bg-white py-4">
+      <div className="m-8 md:flex">
+        <div className="">
           <img src={Questions} className="h-[50vh] mx-auto" />
         </div>
         <div className="flex-1 my-auto">

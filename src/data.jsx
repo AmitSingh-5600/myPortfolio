@@ -1,6 +1,9 @@
 import { nanoid } from "nanoid";
 import { FaReact, FaNodeJs } from "react-icons/fa";
 import { SiMongodb, SiExpress } from "react-icons/si";
+import forkify from "./assets/forkify.png";
+import Mapty from "./assets/Mapty.png";
+import adminDashboard from "./assets/adminDashboard.png";
 
 export const links = [
   { id: nanoid(), href: "#home", text: "home" },
@@ -39,26 +42,41 @@ export const skills = [
 export const projects = [
   {
     id: nanoid(),
-    img: "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=800",
-    url: "https://react-projects.netlify.app/",
-    github: "https://github.com/john-smilga",
-    title: "first project",
-    text: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Asperiores aperiam porro impedit tenetur quo hic omnis doloribus dolores enim deleniti.",
+    img: forkify,
+    url: "https://forkifyrecipy.netlify.app/",
+    github: "https://github.com/AmitSingh-5600/forkify",
+    title: "Forkify",
+    description: [
+      "A recipe finder web app built with vanilla JavaScript and the Forkify API.",
+      "Search over 1 million recipes with dynamic ingredient calculations.",
+      "Features include bookmarking favorite recipes and uploading your own.",
+      "Implemented the MVP architectural pattern for better code organization and maintainability.",
+    ],
   },
   {
     id: nanoid(),
-    img: "https://images.pexels.com/photos/2148222/pexels-photo-2148222.jpeg?auto=compress&cs=tinysrgb&w=800",
-    url: "https://react-projects.netlify.app/",
-    github: "https://github.com/john-smilga",
-    title: "second project",
-    text: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Asperiores aperiam porro impedit tenetur quo hic omnis doloribus dolores enim deleniti.",
+    img: Mapty,
+    url: "https://maptylocations.netlify.app/",
+    github: "https://github.com/AmitSingh-5600/maptyApplication",
+    title: "Mapty",
+    description: [
+      "A workout tracker that logs running and cycling activities with geolocation data.",
+      "Uses the Geolocation API to mark workouts on an interactive map.",
+      "Stores workout data persistently using localStorage for seamless retrieval.",
+      "Interactive UI with DOM manipulation for real-time updates.",
+    ],
   },
   {
     id: nanoid(),
-    img: "https://images.pexels.com/photos/12883026/pexels-photo-12883026.jpeg?auto=compress&cs=tinysrgb&w=800",
-    url: "https://react-projects.netlify.app/",
-    github: "https://github.com/john-smilga",
-    title: "third project",
-    text: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Asperiores aperiam porro impedit tenetur quo hic omnis doloribus dolores enim deleniti.",
+    img: adminDashboard,
+    url: "https://amitsingh-5600.github.io/adminDashboard/",
+    github: "https://github.com/amitsingh-5600/adminDashboard",
+    title: "Admin Dashboard",
+    description: [
+      "A responsive Admin Dashboard built using React and Tailwind CSS.",
+      "Includes data visualization with interactive charts powered by Chart.js.",
+      "Provides an intuitive and user-friendly interface for managing analytics.",
+      "Designed for smooth performance with a clean and modern UI.",
+    ],
   },
 ];

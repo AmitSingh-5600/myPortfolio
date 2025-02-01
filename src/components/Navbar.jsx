@@ -13,7 +13,7 @@ function Navbar() {
               <a
                 key={id}
                 href={href}
-                className="capitalize text-lg tracking-wide text-gray-700 hover:text-emerald-600"
+                className="capitalize text-lg tracking-wide text-gray-700 hover:text-emerald-600 text-add-shadow"
               >
                 {text}
               </a>
