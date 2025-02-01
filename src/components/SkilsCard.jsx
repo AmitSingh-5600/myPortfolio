@@ -1,15 +1,18 @@
 import SectionTitle from "./SectionTitle";
-import Skill from "./Skill";
 import { skills } from "../data";
 
 function SkilsCard() {
   return (
-    <div className="bg-slate-200">
+    <div>
       <SectionTitle />
-      <div className="grid gap-4 w-full bg-gray-200 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 mx-auto max-w-7xl p-4 m-4">
-        {skills.map((x) => {
+      <div className="grid m-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-w-7xl mx-auto">
+        {skills.map((skill) => {
           return (
-            <Skill key={x.id} icon={x.icon} title={x.title} text={x.text} />
+            <div key={skill.id} className="p-4">
+              <div>{skill.icon}</div>
+              <h3 className="text-xl font-bold">{skill.title}</h3>
+              <p>{skill.text}</p>
+            </div>
           );
         })}
       </div>
