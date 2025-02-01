@@ -3,7 +3,7 @@ import { skills } from "../data";
 
 function SkilsCard() {
   return (
-    <div>
+    <div id="skills">
       <SectionTitle />
       <div className="grid m-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-w-7xl mx-auto">
         {skills.map((skill) => {

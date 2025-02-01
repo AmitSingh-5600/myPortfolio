@@ -1,5 +1,5 @@
 import Hero from "./components/Hero";
-import Navbar from "./components/Navbar/Navbar";
+import Navbar from "./components/Navbar";
 import SkillsCard from "./components/SkilsCard";
 
 function App() {
